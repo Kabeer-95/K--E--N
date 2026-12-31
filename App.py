@@ -19,7 +19,7 @@ GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 st.set_page_config(
     page_title="K-E-N | Entertainment Center",
-    page_icon="ken_logo.png",
+    page_icon="💜",
     layout="wide",
     initial_sidebar_state="expanded",
 )
