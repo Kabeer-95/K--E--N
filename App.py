@@ -368,7 +368,7 @@ def show_header():
         if LOGO_PATH.exists():
             st.image(str(LOGO_PATH), use_container_width=True)
         else:
-            st.markdown("## 💜 K-E-N")
+            st.markdown("## ken_logo.png K-E-N")
     st.markdown('<div class="ken-line"></div>', unsafe_allow_html=True)
 
 
